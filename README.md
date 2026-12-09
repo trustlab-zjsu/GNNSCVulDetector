@@ -3,19 +3,6 @@
 This repo is a python implementation of smart contract vulnerability detection using graph neural networks (TMP).
 
 
-## Citation
-Please use this citation in your paper if you refer to our [paper](https://www.ijcai.org/Proceedings/2020/0454.pdf) or code.
-```
-@inproceedings{zhuang2020smart,
-  title={Smart Contract Vulnerability Detection using Graph Neural Network.},
-  author={Zhuang, Yuan and Liu, Zhenguang and Qian, Peng and Liu, Qi and Wang, Xiang and He, Qinming},
-  booktitle={IJCAI},
-  pages={3283--3290},
-  year={2020}
-}
-``` 
-
-
 ## Requirements
 
 #### Required Packages
@@ -121,5 +108,17 @@ If any question, please email to messi.qp711@gmail.com. And, the code is adapted
 1. Li Y, Tarlow D, Brockschmidt M, et al. Gated graph sequence neural networks. ICLR, 2016. [GGNN](https://arxiv.org/abs/1511.05493)
 2. Qian P, Liu Z, He Q, et al. Towards automated reentrancy detection for smart contracts based on sequential models. 2020. [ReChecker](https://github.com/Messi-Q/ReChecker)
 
+## Citation
 
+If you use this work, please cite the [paper](https://doi.org/10.24963/ijcai.2020/454).
 
+```bibtex
+@inproceedings{zhuang2020smart,
+  title = {Smart Contract Vulnerability Detection using Graph Neural Network},
+  author = {Zhuang, Yuan and Liu, Zhenguang and Qian, Peng and Liu, Qi and Wang, Xiang and He, Qinming},
+  booktitle = {Proceedings of the Twenty-Ninth International Joint Conference on Artificial Intelligence (IJCAI-20)},
+  year = {2020},
+  pages = {3283--3290},
+  doi = {10.24963/ijcai.2020/454}
+}
+```
