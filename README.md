@@ -110,23 +110,8 @@ If any question, please email to messi.qp711@gmail.com. And, the code is adapted
 
 ## Citation
 
-The official IJCAI proceedings give the publication year as 2020. Google Scholar exports a different title spelling and the year 2021.
-
 [Published paper](https://doi.org/10.24963/ijcai.2020/454) · [Google Scholar](https://scholar.google.com/scholar?q=%22Smart+Contract+Vulnerability+Detection+using+Graph+Neural+Network%22)
 
-```bibtex
-@inproceedings{zhuang2020smart,
-  title = {Smart Contract Vulnerability Detection using Graph Neural Network},
-  author = {Zhuang, Yuan and Liu, Zhenguang and Qian, Peng and Liu, Qi and Wang, Xiang and He, Qinming},
-  booktitle = {Proceedings of the Twenty-Ninth International Joint Conference on Artificial Intelligence (IJCAI-20)},
-  year = {2020},
-  pages = {3283--3290},
-  doi = {10.24963/ijcai.2020/454}
-}
-```
-
-<details>
-<summary>Original Google Scholar BibTeX</summary>
 
 ```bibtex
 @inproceedings{zhuang2021smart,
